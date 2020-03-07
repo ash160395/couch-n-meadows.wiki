@@ -22,3 +22,12 @@
 
 ***
 
+**Mentor**extends User
+
+***
+
+**Learner**extends User
+
+***
+
+**Follower**extends User
