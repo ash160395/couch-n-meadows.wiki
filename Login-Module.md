@@ -1,5 +1,6 @@
 ## Login Module
 
+
 ***
 
 ### interface descriptions
@@ -15,6 +16,8 @@
 * getFollowers(User)
 * getPosts(User)
 * addPost(Post)
+* editPost(Post)
+* deletePost(Post)
 
 
 ***
