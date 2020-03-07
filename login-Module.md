@@ -22,12 +22,12 @@
 
 ***
 
-**Mentor**extends User
+**Mentor** extends User
 
 ***
 
-**Learner**extends User
+**Learner** extends User
 
 ***
 
-**Follower**extends User
+**Follower** extends User
