@@ -3,9 +3,9 @@
 
 ***
 
-### interface descriptions
-
 **User**
+
+### interface description
 
 * login(token)
 * logout(token)
